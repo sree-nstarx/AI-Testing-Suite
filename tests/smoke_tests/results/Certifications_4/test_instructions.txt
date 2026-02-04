@@ -1,0 +1,24 @@
+13:15:48 - Test Started: Certifications_4
+13:15:48 - Navigate to MedJourney signin page
+13:15:58 - Enter username: shree_009
+13:15:59 - Enter password
+13:16:00 - Click Sign In button
+13:16:00 - Click 'Sign In button'
+13:16:04 - Click My Portfolio & Documents
+13:16:04 - Click 'Portfolio link'
+13:16:08 - Click Credentials section
+13:16:08 - Click 'Credentials'
+13:16:11 - Click Add New Entry button under Certifications
+13:16:11 - Click 'Add New Entry'
+13:16:14 - Select Certification Type: Advanced Cardiac Life(ACLS)
+13:16:16 - Enter Certification Number: ACLS-IND-24-589320
+13:16:17 - Enter Provider: American Heart Association (AHA)
+13:16:18 - Select Certification Status: Active
+13:16:20 - Enter Classification: Critical Care
+13:16:21 - Select Country: United States
+13:16:26 - Select State/Province: Ohio
+13:16:32 - Click on StartDate and Select the StartDate as '08/14/2024'
+13:16:33 - Click on the ExpirationDate and Select the ExpirationDate as '08/14/2026'
+13:16:35 - Click Add Details button
+13:16:35 - Click 'Add Details'
+13:16:39 - Verify certification entry was added successfully

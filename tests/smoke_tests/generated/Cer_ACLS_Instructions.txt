@@ -1,0 +1,39 @@
+Test Case: Cer_ACLS
+Generated: 2026-01-29 14:07:47
+AI Provider: Claude (Anthropic)
+
+Description:
+Cardio
+
+URL: https://medjourney-dev.nstarxinc.com/signin
+Username: sree_09
+
+Instructions:
+1.Click on the URL provided
+2.Enter Username provided in the 'Username' Field
+3.Enter Password provided in the 'Password' Field
+4.Click on the Sign in button
+5. Once logged in navigate to the left side Navigation  'My Portfolio & Documents' click on it
+6.On the right side under the Sections click on the 'Credentials'
+7.click on 'Add New Entry' on the plus sign under the Certifications
+8.Under Certification Type drop down click on the Select where there is arrow and from drop down select 'Advanced Cardiac Life(ACLS)
+9.In Certification#x text box enter 'ACLS-IND-24-589320'
+10.Click on Provider text box and enter 'American Heart Association (AHA)'
+11.Under Certification Status * click on the 'SelectStatus' and select 'Active'
+12.Fill the Classification text box with 'Critical Care'
+13.Click on box below Country and select 'United States'
+14.Click on State/Province box and select 'Ohio'
+15.click on StartDate and Select the StartDate as '08/14/2024'
+16.Click on the ExpirationDate and Select the ExpirationDate as '08/14/2026'
+17.Click on Add Details
+
+Expected Result:
+Cardio
+
+Features:
+- Inherits from EnhancedTestBase
+- Element highlighting (red border + yellow background)
+- Self-healing locators (multiple fallback strategies)
+- Automatic iframe detection
+- Organized screenshots and logs
+- Execution time tracking

@@ -1,0 +1,12 @@
+{
+  "test_name": "Certifications_4",
+  "build_time_seconds": 3.05,
+  "test_time_seconds": 27.25,
+  "total_time_seconds": 30.3,
+  "tests_run": 1,
+  "tests_passed": 0,
+  "tests_failed": 1,
+  "success": false,
+  "timestamp": "2026-01-14T16:31:12.925504",
+  "test_type": "smoke"
+}

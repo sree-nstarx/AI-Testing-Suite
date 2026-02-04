@@ -1,0 +1,29 @@
+14:52:05 - Test Started: Med_School_Gem
+14:52:05 - Navigate to application
+14:52:14 - Enter username
+14:52:14 - Fill field 'Username' with 'shree_009'
+14:52:15 - Enter password
+14:52:15 - Fill field 'Password' with 'Shree@369'
+14:52:15 - Click Sign In
+14:52:15 - Click 'Sign In button'
+14:52:19 - 1.Click on the URL provided
+14:52:19 - 2.Enter Username provided in the 'Username' Field
+14:52:19 - 3.Enter Password provided in the 'Password' Field
+14:52:20 - 4.Click on the Sign in button
+14:52:20 - 5. Once logged in navigate to the left side Navigation  'My Portfolio & Documents' click on it
+14:52:20 - 6.On the right side under the Sections click on the 'Medical School Training'
+14:52:20 - 7.click on 'Add New Entry' on the plus sign under the 'Medical School Training'
+14:52:20 - 8.Click on 'Institution Name' text field and fill it with 'Harvard University'
+14:52:20 - 9.Under 'Suffix' drop down click on the 'select' drop down and select 'Dr.' and click on it to select
+14:52:20 - 10.Click on 'First Name' text box and fill it with 'Sree' and click on the 'Last Name'and fill it as 'Lakshmi'
+14:52:20 - 11.Under 'Training Type' click on the drop down click on 'select' 'Residency'
+14:52:21 - 12. Click 'Speciality' text box and fill it with 'cardiology'
+14:52:21 - 13.Under 'Email Address' text box fill it with 'k.sree911@gmail.com'
+14:52:21 - 14.Under the  'Start Date' there is date picker click on it and select as 4 years prior to Today's date from the date picker
+14:52:21 - 15.Under the  'End Date' there is date picker ,select as 6 months  prior to Today's date from date picker
+14:52:21 - 16. Under the 'Completion Status' there is drop down click on 'Select Certification status' and select as 'Completed'
+14:52:21 - 17. Under 'Completion Date' select the date as same as 'End Date' and select it from date picker.
+14:52:21 - 18.Under 'Upload Certificate of Completion' click on 'Click to upload' and select and upload the image from the path given '/home/skammakattu/Downloads/ACLS.png'
+14:52:21 - 19.Click on 'Add details'
+14:52:21 - Verify: Gemini 
+14:52:22 - Test failed: ✅ Test completed successfully: Gemini 

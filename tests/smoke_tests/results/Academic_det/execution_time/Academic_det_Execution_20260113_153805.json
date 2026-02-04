@@ -1,0 +1,12 @@
+{
+  "test_name": "Academic_det",
+  "build_time_seconds": 10.9,
+  "test_time_seconds": 63.84,
+  "total_time_seconds": 74.74,
+  "tests_run": 1,
+  "tests_passed": 0,
+  "tests_failed": 1,
+  "success": false,
+  "timestamp": "2026-01-13T15:38:05.970691",
+  "test_type": "smoke"
+}

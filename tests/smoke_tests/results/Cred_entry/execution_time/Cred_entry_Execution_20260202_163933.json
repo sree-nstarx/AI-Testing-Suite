@@ -1,0 +1,12 @@
+{
+  "test_name": "Cred_entry",
+  "build_time_seconds": 5.84,
+  "test_time_seconds": 36.18,
+  "total_time_seconds": 42.02,
+  "tests_run": 1,
+  "tests_passed": 0,
+  "tests_failed": 1,
+  "success": false,
+  "timestamp": "2026-02-02T16:39:33.483376",
+  "test_type": "smoke"
+}

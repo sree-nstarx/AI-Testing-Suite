@@ -1,0 +1,8 @@
+{
+  "ai_provider": "claude",
+  "browser": "Chrome",
+  "headless": false,
+  "implicit_wait": 10,
+  "capture_screenshots": true,
+  "highlight_elements": true
+}

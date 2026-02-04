@@ -1,0 +1,219 @@
+.documentation-tab {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.doc-grid {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.doc-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+}
+
+.doc-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+.doc-card.full-width {
+  grid-column: 1 / -1;
+}
+
+.doc-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+.doc-icon.features {
+  background: var(--gradient-secondary);
+}
+
+.doc-icon.workflow {
+  background: var(--gradient-primary);
+}
+
+.doc-icon.input {
+  background: var(--gradient-accent);
+}
+
+.doc-icon.api {
+  background: linear-gradient(135deg, var(--nstarx-green), #a8d47f);
+}
+
+.doc-icon.troubleshoot {
+  background: linear-gradient(135deg, var(--error), #ff6b6b);
+}
+
+.doc-card h3 {
+  font-size: 1.5rem;
+  color: var(--nstarx-purple);
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.doc-card ul, .doc-card ol {
+  margin-left: 1.5rem;
+  line-height: 2;
+}
+
+.doc-card li {
+  margin-bottom: 0.75rem;
+  color: var(--gray-700);
+}
+
+.doc-card strong {
+  color: var(--nstarx-purple);
+  font-weight: 600;
+}
+
+.format-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.format-item h4 {
+  font-size: 1.15rem;
+  color: var(--nstarx-blue);
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.format-item p {
+  color: var(--gray-600);
+  margin-bottom: 1rem;
+}
+
+.code-example {
+  background: var(--gray-900);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.code-example pre {
+  padding: 1rem;
+  margin: 0;
+  color: #a8dadc;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  overflow-x: auto;
+}
+
+.api-list {
+  list-style: none !important;
+  margin-left: 0 !important;
+}
+
+.api-list li {
+  background: var(--gray-50);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid var(--nstarx-purple);
+}
+
+.api-list a {
+  color: var(--nstarx-blue);
+  text-decoration: none;
+  font-weight: 600;
+  display: block;
+  margin-top: 0.5rem;
+  transition: color var(--transition-fast);
+}
+
+.api-list a:hover {
+  color: var(--nstarx-green);
+  text-decoration: underline;
+}
+
+.doc-card dl {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.doc-card dt {
+  font-weight: 700;
+  color: var(--nstarx-purple);
+  font-size: 1.05rem;
+}
+
+.doc-card dd {
+  margin: 0.5rem 0 0 0;
+  color: var(--gray-700);
+  padding-left: 1.5rem;
+  border-left: 3px solid var(--nstarx-light-purple);
+}
+
+.tips-section {
+  background: linear-gradient(135deg, var(--nstarx-light-purple), var(--nstarx-light-green));
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: var(--shadow-xl);
+}
+
+.tips-section h3 {
+  font-size: 1.75rem;
+  color: var(--nstarx-dark-purple);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.tip-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+}
+
+.tip-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.tip-card h4 {
+  font-size: 1.1rem;
+  color: var(--nstarx-purple);
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.tip-card p {
+  color: var(--gray-700);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .format-grid, .tips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doc-card {
+    padding: 1.5rem;
+  }
+
+  .tips-section {
+    padding: 1.5rem;
+  }
+}

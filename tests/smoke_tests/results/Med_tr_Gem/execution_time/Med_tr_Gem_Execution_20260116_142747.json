@@ -1,0 +1,12 @@
+{
+  "test_name": "Med_tr_Gem",
+  "build_time_seconds": 3.27,
+  "test_time_seconds": 19.7,
+  "total_time_seconds": 22.98,
+  "tests_run": 1,
+  "tests_passed": 0,
+  "tests_failed": 1,
+  "success": false,
+  "timestamp": "2026-01-16T14:27:47.333884",
+  "test_type": "smoke"
+}

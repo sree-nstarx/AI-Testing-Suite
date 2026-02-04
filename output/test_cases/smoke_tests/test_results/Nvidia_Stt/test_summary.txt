@@ -1,0 +1,70 @@
+============================================
+Nvidia_Stt Test Execution Summary
+============================================
+
+Test Name: Nvidia_Stt_Test
+Test Location: /home/skammakattu/Downloads/SmokeTest Case Scripts/AItest_Streamlit_Regression_chat/output/test_cases/smoke_tests/test_files/Nvidia_Stt.cs
+Execution Date: 2026-01-07
+Duration: 1 minute 22 seconds
+
+============================================
+BUILD RESULTS
+============================================
+Status: SUCCESS ✅
+Build output saved to: build.log
+
+============================================
+TEST EXECUTION RESULTS
+============================================
+Status: FAILED ❌
+Total Tests: 1
+Passed: 0
+Failed: 1
+
+============================================
+FAILURE DETAILS
+============================================
+Error: target frame detached (failed to check if window was closed: disconnected: Unable to receive message from renderer)
+Session: Chrome 131.0.6778.108
+
+Failed at Line 77 in Nvidia_Stt.cs:
+- Step: Enter password field
+- Reason: The browser frame became detached during execution, likely due to:
+  * Page redirect or navigation during form submission
+  * Session disconnection
+  * Timing/synchronization issue with the web page
+
+Stack Trace Location:
+AItest_Streamlit_Regression_chat.SmokeTests.Nvidia_Stt.Nvidia_Stt_Test()
+
+============================================
+TEST STEPS EXECUTED
+============================================
+✅ 1. Navigate to Nvidia website
+✅ 2. Click Login button
+✅ 3. Accept cookies (if present)
+✅ 4. Enter email/username: "shree_009"
+✅ 5. Click Next button
+❌ 6. Enter password (FAILED - frame detached)
+⏭️  7. Click Login/Submit button (NOT REACHED)
+⏭️  8. Navigate to specific URL (NOT REACHED)
+⏭️  9. Search for model (NOT REACHED)
+⏭️  10. Additional test steps (NOT REACHED)
+
+============================================
+RECOMMENDATIONS
+============================================
+1. Add explicit waits before interacting with password field
+2. Check if page navigation occurs after clicking Next
+3. Add retry logic for frame detachment scenarios
+4. Consider using JavaScript executor for more reliable element interaction
+5. Add page load validation before proceeding to next steps
+
+============================================
+FILES
+============================================
+- build.log: Complete build output
+- test_output.log: Full test execution output with stack trace
+- test_summary.txt: This summary file
+
+============================================

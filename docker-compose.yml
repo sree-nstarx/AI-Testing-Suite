@@ -1,0 +1,97 @@
+version: '3.8'
+
+services:
+  # Backend API Server
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: ai-test-suite-backend
+    ports:
+      - "8005:8005"
+    environment:
+      # AI Provider API Keys
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+
+      # Configuration
+      - ALLOWED_ORIGINS=http://localhost:3005,http://frontend:3005
+      - PYTHONUNBUFFERED=1
+    volumes:
+      # Mount test directories for persistence
+      - ./tests:/app/tests
+      - ./backend:/app
+      # Logs
+      - backend-logs:/app/logs
+      # Docker socket for running tests via test-executor container
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - ai-test-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8005/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # Frontend React App
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: ai-test-suite-frontend
+    ports:
+      - "3005:3005"
+    depends_on:
+      - backend
+    networks:
+      - ai-test-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:3005/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # Ollama (Optional - Local LLM)
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ai-test-suite-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    networks:
+      - ai-test-network
+    restart: unless-stopped
+    # Uncomment if you have GPU
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+
+  # .NET Test Executor (Optional - for running tests in container)
+  test-executor:
+    image: mcr.microsoft.com/dotnet/sdk:8.0
+    container_name: ai-test-suite-executor
+    working_dir: /tests
+    volumes:
+      - ./tests:/tests
+    networks:
+      - ai-test-network
+    command: tail -f /dev/null  # Keep container running
+    restart: unless-stopped
+
+networks:
+  ai-test-network:
+    driver: bridge
+
+volumes:
+  backend-logs:
+  ollama-data:

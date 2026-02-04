@@ -1,0 +1,23 @@
+# Test Input Steps: Portfolio_sample
+Generated: Mon Jan 19 01:02:41 PM IST 2026
+URL: https://medjourney-dev.nstarxinc.com/signin
+
+## Description
+test case inputs
+
+## Test Steps
+
+
+## Total Steps: 0
+
+## Expected Result
+All steps should execute successfully, and the test should complete without errors.
+
+## Generated With
+- AI-powered screenshot analysis
+- Claude Vision API element detection
+- Self-healing locator strategies
+- Iframe and dynamic element detection
+
+---
+*These steps can be used as input for test case generation or manual testing.*

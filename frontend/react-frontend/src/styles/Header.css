@@ -1,0 +1,139 @@
+.header {
+  background: linear-gradient(135deg, #04052E 0%, #140152 100%);
+  padding: 0.5rem 0.25rem;
+  box-shadow: 0 4px 12px rgba(4, 5, 46, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  max-width: 1600px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0;
+}
+
+.logo-section {
+  flex-shrink: 0;
+  order: -1;
+  margin-right: auto;
+  position: absolute;
+  left: 0.25rem;
+  top: 0.25rem;
+}
+
+.logo-container {
+  background: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 45px;
+  transition: all var(--transition-base);
+}
+
+.logo-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo-img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.logo-fallback {
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+  color: #04052E;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.title-section {
+  flex: 0 1 auto;
+  text-align: left;
+  margin-left: 10rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.main-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #FFFFFF !important;
+  margin: 0 0 0.25rem 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.gradient-text {
+  color: #FFFFFF !important;
+  font-weight: 800;
+}
+
+.subtitle {
+  color: #FFFFFF !important;
+  font-size: 1rem;
+  font-weight: 500;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  margin: 0;
+}
+
+
+@media (max-width: 1024px) {
+  .header-content {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .title-section {
+    text-align: left;
+  }
+
+  .main-title {
+    font-size: 1.75rem;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .logo-img {
+    height: 45px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 1rem 1.5rem;
+  }
+
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .logo-section {
+    width: 100%;
+  }
+
+  .title-section {
+    width: 100%;
+  }
+
+  .main-title {
+    font-size: 1.5rem;
+  }
+
+  .subtitle {
+    font-size: 0.875rem;
+  }
+}

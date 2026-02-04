@@ -1,0 +1,12 @@
+{
+  "test_name": "ACLS_Certification",
+  "build_time_seconds": 16.05,
+  "test_time_seconds": 64.61,
+  "total_time_seconds": 80.66,
+  "tests_run": 1,
+  "tests_passed": 0,
+  "tests_failed": 1,
+  "success": false,
+  "timestamp": "2026-02-02T12:33:54.583249",
+  "test_type": "smoke"
+}

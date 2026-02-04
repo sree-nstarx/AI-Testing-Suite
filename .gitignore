@@ -1,0 +1,130 @@
+# ===================================
+# AI Testing Suite - Security .gitignore
+# ===================================
+
+# CRITICAL: Environment variables and secrets
+.env
+.env.local
+.env.*.local
+.env.production
+
+# API Keys and Credentials
+*.key
+*.pem
+*_credentials.json
+credentials/
+.key
+encrypted_credentials.json
+
+# Test Output with Potential PII
+output/screenshots/
+output/logs/
+output/reports/
+output/test_cases/GeneratedTests/*.cs
+output/test_cases/GeneratedTests/test_instructions/
+
+# Compiled .NET binaries
+output/test_cases/GeneratedTests/bin/
+output/test_cases/GeneratedTests/obj/
+output/test_cases/GeneratedTests/TestResults/
+*.dll
+*.exe
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+logs/
+
+# Node modules (React frontend)
+react-frontend/node_modules/
+react-frontend/dist/
+react-frontend/build/
+react-frontend/.env
+react-frontend/.env.local
+
+# Database files (if any)
+*.db
+*.sqlite
+*.sqlite3
+
+# Test reports and coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Security scan results
+security-scan-results/
+vulnerability-reports/
+
+# Backup files
+*.backup
+*~
+
+# Sensitive configuration
+config/production.json
+config/secrets.json

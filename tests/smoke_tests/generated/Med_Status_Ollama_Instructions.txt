@@ -1,0 +1,23 @@
+Test Case: Med_Status_Ollama
+Generated: 2026-01-21 18:03:30
+AI Provider: Ollama (qwen2.5-coder:3b)
+
+Description:
+Test status page
+
+URL: https://medjourney.app/status
+Username: Not specified
+
+Instructions:
+Navigate to status page. Verify title. Check status shows Active. Click refresh. Verify updates.
+
+Expected Result:
+Status page loads and shows Active status
+
+Features:
+- Inherits from EnhancedTestBase
+- Element highlighting (red border + yellow background)
+- Self-healing locators (multiple fallback strategies)
+- Automatic iframe detection
+- Organized screenshots and logs
+- Execution time tracking

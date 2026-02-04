@@ -1,0 +1,12 @@
+{
+  "test_name": "Academic_Details_entry",
+  "build_time_seconds": 5.74,
+  "test_time_seconds": 56.42,
+  "total_time_seconds": 62.15,
+  "tests_run": 1,
+  "tests_passed": 0,
+  "tests_failed": 1,
+  "success": false,
+  "timestamp": "2026-01-13T15:53:24.596477",
+  "test_type": "smoke"
+}

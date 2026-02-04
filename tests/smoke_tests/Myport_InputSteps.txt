@@ -1,0 +1,175 @@
+# Test Input Steps: Myport
+Generated: Mon Jan 19 01:10:06 PM IST 2026
+URL: https://medjourney-dev.nstarxinc.com/signin
+
+## Description
+portfolio steps
+
+## Test Steps
+
+### Screenshot 1 - UI Elements
+
+**Step 1:** Enter text in the 'First Name' field
+   - Element: Input field
+   - Label/Name: First Name
+   - Description: First Name input field
+
+**Step 2:** Enter text in the 'Last Name' field
+   - Element: Input field
+   - Label/Name: Last Name
+   - Description: Last Name input field
+
+**Step 3:** Enter email address in the 'Primary Email' field
+   - Element: Input field
+   - Label/Name: Primary Email
+   - Description: Primary Email input field
+
+**Step 4:** Enter email address in the 'Secondary Email' field
+   - Element: Input field
+   - Label/Name: Secondary Email
+   - Description: Secondary Email input field
+
+**Step 5:** Enter text in the 'Phone Number' field
+   - Element: Input field
+   - Label/Name: Phone Number
+   - Description: Phone Number input field
+
+**Step 6:** Enter text in the 'Date of Birth' field
+   - Element: Input field
+   - Label/Name: Date of Birth
+   - Description: Date of Birth input field
+
+**Step 7:** Select an option from the 'Gender' dropdown
+   - Element: Dropdown/Select
+   - Description: Gender dropdown select field
+
+**Step 8:** Select an option from the 'Sexual Preference' dropdown
+   - Element: Dropdown/Select
+   - Description: Sexual Preference dropdown select field
+
+**Step 9:** Select an option from the 'Languages (Multi select)' dropdown
+   - Element: Dropdown/Select
+   - Description: Languages multi-select dropdown field
+
+**Step 10:** Click the 'English ×' button
+   - Element: Button
+   - Description: English language tag remove button
+
+**Step 11:** Click the 'Hindi ×' button
+   - Element: Button
+   - Description: Hindi language tag remove button
+
+**Step 12:** Click the 'Spanish ×' button
+   - Element: Button
+   - Description: Spanish language tag remove button
+
+**Step 13:** Click the 'Save Changes' button
+   - Element: Button
+   - Description: Save Changes button
+
+**Step 14:** Click the 'Dashboard' link
+   - Element: Hyperlink
+   - Description: Dashboard navigation link
+
+**Step 15:** Click the 'My Portfolio & Documents' link
+   - Element: Hyperlink
+   - Description: My Portfolio & Documents navigation link
+
+**Step 16:** Click the 'Program Discovery' link
+   - Element: Hyperlink
+   - Description: Program Discovery navigation link
+
+**Step 17:** Click the 'My Applications' link
+   - Element: Hyperlink
+   - Description: My Applications navigation link
+
+**Step 18:** Click the 'My Interviews' link
+   - Element: Hyperlink
+   - Description: My Interviews navigation link
+
+**Step 19:** Click the 'Messages' link
+   - Element: Hyperlink
+   - Description: Messages navigation link
+
+**Step 20:** Click the 'Settings' link
+   - Element: Hyperlink
+   - Description: Settings navigation link
+
+**Step 21:** Click the 'Support' link
+   - Element: Hyperlink
+   - Description: Support navigation link
+
+**Step 22:** Click the 'Logout' link
+   - Element: Hyperlink
+   - Description: Logout navigation link
+
+**Step 23:** Click the 'Personal Information' link
+   - Element: Hyperlink
+   - Description: Personal Information section link
+
+**Step 24:** Click the 'Academic Details' link
+   - Element: Hyperlink
+   - Description: Academic Details section link
+
+**Step 25:** Click the 'Exam Scores' link
+   - Element: Hyperlink
+   - Description: Exam Scores section link
+
+**Step 26:** Click the 'Credentials' link
+   - Element: Hyperlink
+   - Description: Credentials section link
+
+**Step 27:** Click the 'Medical School Training' link
+   - Element: Hyperlink
+   - Description: Medical School Training section link
+
+**Step 28:** Click the 'Work History / Experiences' link
+   - Element: Hyperlink
+   - Description: Work History / Experiences section link
+
+**Step 29:** Click the 'Publications & Research' link
+   - Element: Hyperlink
+   - Description: Publications & Research section link
+
+**Step 30:** Click the 'Recommendations' link
+   - Element: Hyperlink
+   - Description: Recommendations section link
+
+**Step 31:** Click the 'Continuing Medical Education' link
+   - Element: Hyperlink
+   - Description: Continuing Medical Education section link
+
+**Step 32:** Click the 'Health Information' link
+   - Element: Hyperlink
+   - Description: Health Information section link
+
+**Step 33:** Click the 'Procedure Logbook' link
+   - Element: Hyperlink
+   - Description: Procedure Logbook section link
+
+**Step 34:** Click the 'Hospital Affiliations' link
+   - Element: Hyperlink
+   - Description: Hospital Affiliations section link
+
+**Step 35:** Click the 'Malpractice Insurance' link
+   - Element: Hyperlink
+   - Description: Malpractice Insurance section link
+
+**Step 36:** Click the 'My Portfolio' link
+   - Element: Hyperlink
+   - Description: My Portfolio breadcrumb link
+
+
+## Total Steps: 36
+
+## Expected Result
+All steps should execute successfully, and the test should complete without errors.
+
+## Generated With
+- AI-powered screenshot analysis
+- Claude Vision API element detection
+- Self-healing locator strategies
+- Iframe and dynamic element detection
+
+---
+*These steps can be used as input for test case generation or manual testing.*

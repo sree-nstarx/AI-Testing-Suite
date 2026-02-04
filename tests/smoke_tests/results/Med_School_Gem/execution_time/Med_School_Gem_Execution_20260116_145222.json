@@ -1,0 +1,12 @@
+{
+  "test_name": "Med_School_Gem",
+  "build_time_seconds": 3.04,
+  "test_time_seconds": 19.56,
+  "total_time_seconds": 22.6,
+  "tests_run": 1,
+  "tests_passed": 0,
+  "tests_failed": 1,
+  "success": false,
+  "timestamp": "2026-01-16T14:52:22.577919",
+  "test_type": "smoke"
+}

@@ -1,0 +1,12 @@
+{
+  "test_name": "Nvi_test",
+  "build_time_seconds": 6.81,
+  "test_time_seconds": 159.81,
+  "total_time_seconds": 166.62,
+  "tests_run": 1,
+  "tests_passed": 1,
+  "tests_failed": 0,
+  "success": true,
+  "timestamp": "2026-01-29T20:18:30.564512",
+  "test_type": "smoke"
+}

@@ -1,0 +1,100 @@
+.tab-content-container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+  animation: slideInUp 0.5s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.tabs-nav {
+  display: flex;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 1rem;
+  border-bottom: 2px solid var(--gray-200);
+  overflow-x: auto;
+}
+
+.tab-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.5rem;
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #4B5563;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  white-space: nowrap;
+}
+
+.tab-button:hover {
+  background: #3B1FA0;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.tab-button.active {
+  background: var(--gradient-secondary);
+  color: white;
+  border-color: var(--nstarx-purple);
+  box-shadow: var(--shadow-md);
+}
+
+.tab-button svg {
+  font-size: 1.25rem;
+}
+
+.tab-panel {
+  padding: 2rem;
+  min-height: 500px;
+}
+
+/* Scrollbar for tabs navigation */
+.tabs-nav::-webkit-scrollbar {
+  height: 6px;
+}
+
+.tabs-nav::-webkit-scrollbar-track {
+  background: var(--gray-200);
+  border-radius: 3px;
+}
+
+.tabs-nav::-webkit-scrollbar-thumb {
+  background: var(--nstarx-purple);
+  border-radius: 3px;
+}
+
+@media (max-width: 768px) {
+  .tab-button {
+    padding: 0.75rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .tab-button span {
+    display: none;
+  }
+
+  .tab-button svg {
+    font-size: 1.5rem;
+  }
+
+  .tab-panel {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,40 @@
+# Backend Dockerfile - AI Test Automation Suite
+FROM python:3.11-slim-bookworm
+
+# Set working directory
+WORKDIR /app
+
+# Install Docker CLI for running tests via test-executor container
+# Download static Docker CLI binary
+ADD https://download.docker.com/linux/static/stable/x86_64/docker-24.0.7.tgz /tmp/docker.tgz
+RUN tar -xzf /tmp/docker.tgz -C /tmp && \
+    mv /tmp/docker/docker /usr/local/bin/ && \
+    rm -rf /tmp/docker /tmp/docker.tgz && \
+    chmod +x /usr/local/bin/docker
+
+# Copy requirements first for better caching
+COPY backend/requirements.txt .
+
+# Install Python dependencies
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt && \
+    pip install --no-cache-dir requests
+
+# Copy backend code
+COPY backend/ /app/
+
+# Create necessary directories
+RUN mkdir -p /app/tests/smoke_tests/generated \
+    /app/tests/smoke_tests/results \
+    /app/tests/regression_tests/generated \
+    /app/tests/regression_tests/results
+
+# Expose port
+EXPOSE 8005
+
+# Health check using Python instead of curl
+HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8005/api/health')" || exit 1
+
+# Run the application
+CMD ["python", "api_server.py", "--port=8005"]

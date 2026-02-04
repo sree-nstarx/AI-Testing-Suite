@@ -1,0 +1,41 @@
+Test Case: Medical_School_tr
+Generated: 2026-01-16 14:15:36
+AI Provider: Claude (Anthropic)
+
+Description:
+medical school entry
+
+URL: https://medjourney-dev.nstarxinc.com/signin
+Username: shree_009
+
+Instructions:
+1.Click on the URL provided 
+2.Enter Username provided in the 'Username' Field 
+3.Enter Password provided in the 'Password' Field
+4.Click on the Sign in button 
+5. Once logged in navigate to the left side Navigation  'My Portfolio & Documents' click on it
+6.On the right side under the Sections click on the 'Medical School Training'
+7.click on 'Add New Entry' on the plus sign under the 'Medical School Training'
+8.Click on 'Institution Name' text field and fill it with 'Harvard University'
+9.Under 'Suffix' drop down click on the 'select' drop down and select 'Dr.' and click on it to select 
+10.Click on 'First Name' text box and fill it with 'Shree' and click on the 'Last Name'and fill it as 'Lakshmi'
+11.Under 'Training Type' click on the drop down click on 'select' 'Residency'
+12. Click 'Speciality' text box and fill it with 'cardiology'
+13.Under 'Email Address' text box fill it with 'k.sree911@gmail.com'
+14.Under the  'Start Date' there is date picker click on it and select as 4 years prior to Today's date from the date picker 
+15.Under the  'End Date' there is date picker ,select as 6 months  prior to Today's date from date picker
+16. Under the 'Completion Status' there is drop down click on 'Select Certification status' and select as 'Completed'
+17. Under 'Completion Date' select the date as same as 'End Date' and select it from date picker.
+18.Under 'Upload Certificate of Completion' click on 'Click to upload' and select and upload the image from the path given as /home/skammakattu/Downloads/ACLS.png
+19.Click on 'Add details'
+
+Expected Result:
+Medical school entry details 
+
+Features:
+- Inherits from EnhancedTestBase
+- Element highlighting (red border + yellow background)
+- Self-healing locators (multiple fallback strategies)
+- Automatic iframe detection
+- Organized screenshots and logs
+- Execution time tracking

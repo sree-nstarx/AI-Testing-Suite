@@ -1,0 +1,12 @@
+{
+  "test_name": "Medical_School_Claude",
+  "build_time_seconds": 1.06,
+  "test_time_seconds": 66.45,
+  "total_time_seconds": 67.51,
+  "tests_run": 1,
+  "tests_passed": 0,
+  "tests_failed": 1,
+  "success": false,
+  "timestamp": "2026-01-16T17:41:52.965907",
+  "test_type": "smoke"
+}

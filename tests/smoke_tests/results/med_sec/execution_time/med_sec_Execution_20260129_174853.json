@@ -1,0 +1,12 @@
+{
+  "test_name": "med_sec",
+  "build_time_seconds": 3.74,
+  "test_time_seconds": 119.21,
+  "total_time_seconds": 122.95,
+  "tests_run": 1,
+  "tests_passed": 1,
+  "tests_failed": 0,
+  "success": true,
+  "timestamp": "2026-01-29T17:48:53.996327",
+  "test_type": "smoke"
+}

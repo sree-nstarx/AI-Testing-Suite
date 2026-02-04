@@ -1,0 +1,12 @@
+{
+  "test_name": "Med_School_data",
+  "build_time_seconds": 15.53,
+  "test_time_seconds": 59.91,
+  "total_time_seconds": 75.44,
+  "tests_run": 1,
+  "tests_passed": 0,
+  "tests_failed": 1,
+  "success": false,
+  "timestamp": "2026-01-29T18:24:58.576958",
+  "test_type": "smoke"
+}

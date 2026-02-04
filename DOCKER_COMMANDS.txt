@@ -1,0 +1,175 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║              DOCKER COMMANDS - QUICK REFERENCE                       ║
+║              AI Test Automation Suite                                ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+📂 NAVIGATE TO PROJECT
+══════════════════════════════════════════════════════════════════════
+cd "/home/skammakattu/Downloads/SmokeTest Case Scripts/AItest_Streamlit_Regression_chat"
+
+
+🚀 START CONTAINERS
+══════════════════════════════════════════════════════════════════════
+./docker-start.sh                    # Automated (RECOMMENDED)
+docker compose up -d                 # Manual (background)
+docker compose up                    # Manual (with live logs)
+docker compose up -d --build         # Rebuild and start
+
+
+🛑 STOP CONTAINERS
+══════════════════════════════════════════════════════════════════════
+./docker-stop.sh                     # Automated (RECOMMENDED)
+docker compose stop                  # Keep data, quick restart
+docker compose down                  # Remove containers, keep volumes
+docker compose down -v               # Remove EVERYTHING (careful!)
+
+
+📊 CHECK STATUS
+══════════════════════════════════════════════════════════════════════
+docker compose ps                    # Running containers
+docker stats                         # Resource usage (live)
+curl http://localhost:8005/api/health  # Backend health
+curl http://localhost:3005           # Frontend status
+
+
+📝 VIEW LOGS
+══════════════════════════════════════════════════════════════════════
+docker compose logs -f               # All services (live)
+docker compose logs -f backend       # Backend only
+docker compose logs -f frontend      # Frontend only
+docker compose logs --tail=100       # Last 100 lines
+docker compose logs --since 10m      # Last 10 minutes
+
+
+🔄 RESTART
+══════════════════════════════════════════════════════════════════════
+docker compose restart               # Restart all
+docker compose restart backend       # Restart backend only
+docker compose up -d --build         # Rebuild and restart all
+
+
+🔨 REBUILD (After Code Changes)
+══════════════════════════════════════════════════════════════════════
+docker compose up -d --build backend    # Rebuild backend
+docker compose up -d --build frontend   # Rebuild frontend
+docker compose up -d --build            # Rebuild all
+docker compose build --no-cache backend # Force full rebuild
+
+
+💻 ACCESS CONTAINER SHELL
+══════════════════════════════════════════════════════════════════════
+docker compose exec backend bash     # Backend shell
+docker compose exec frontend sh      # Frontend shell (Alpine)
+docker compose exec ollama bash      # Ollama shell
+exit                                 # Exit shell
+
+
+📦 OLLAMA MODELS (Optional - FREE AI)
+══════════════════════════════════════════════════════════════════════
+docker compose exec ollama ollama pull qwen2.5-coder:3b   # Small (1.9GB)
+docker compose exec ollama ollama pull qwen2.5-coder:7b   # Large (4.7GB)
+docker compose exec ollama ollama list                    # List models
+docker compose exec ollama ollama run qwen2.5-coder:3b "test"  # Test
+
+
+🧹 CLEANUP
+══════════════════════════════════════════════════════════════════════
+docker container prune               # Remove stopped containers
+docker image prune                   # Remove unused images
+docker volume prune                  # Remove unused volumes
+docker system prune -a               # Remove ALL unused resources
+docker system df                     # Check disk usage
+
+
+🌐 ACCESS URLs (After Starting)
+══════════════════════════════════════════════════════════════════════
+http://localhost:3005                # Frontend (Main UI)
+http://localhost:8005                # Backend API
+http://localhost:8005/docs           # API Documentation
+http://localhost:11434               # Ollama API
+
+
+🔍 TROUBLESHOOTING
+══════════════════════════════════════════════════════════════════════
+docker compose logs backend          # Check backend errors
+docker compose down && docker compose up -d --build  # Full restart
+lsof -i :8005                       # Check port usage
+docker compose ps -a                 # All containers (including stopped)
+
+
+📋 COMMON WORKFLOWS
+══════════════════════════════════════════════════════════════════════
+
+START FOR FIRST TIME:
+  ./docker-start.sh
+  (Wait 2-5 minutes for build)
+  Open: http://localhost:3005
+
+DAILY START:
+  docker compose up -d
+  Open: http://localhost:3005
+
+AFTER CODE CHANGES:
+  docker compose up -d --build backend
+  docker compose logs -f backend
+
+DAILY STOP:
+  docker compose stop
+
+VIEW ALL LOGS:
+  docker compose logs -f
+
+COMPLETE CLEANUP:
+  docker compose down -v
+
+
+⚙️ SERVICES RUNNING
+══════════════════════════════════════════════════════════════════════
+backend         → http://localhost:8005   (FastAPI + AI)
+frontend        → http://localhost:3005   (React UI)
+ollama          → http://localhost:11434  (Local AI - FREE)
+test-executor   → (Background .NET SDK)
+
+
+📚 DOCUMENTATION
+══════════════════════════════════════════════════════════════════════
+DOCKER_SETUP_COMPLETE.md         # Setup verification
+DOCKER_START_STOP_GUIDE.md       # Detailed guide
+DOCKER_QUICK_START.md            # Quick reference
+DOCKER_SETUP.md                  # Complete documentation
+
+
+💡 TIPS
+══════════════════════════════════════════════════════════════════════
+- Use ./docker-start.sh for automatic health checks
+- Use docker compose logs -f to see live logs
+- Use docker compose stop for quick daily shutdown
+- Use docker compose down for full cleanup
+- Press Ctrl+C to exit log view
+- Download Ollama models for FREE test generation
+
+
+🎯 QUICK START
+══════════════════════════════════════════════════════════════════════
+1. cd "/home/skammakattu/Downloads/SmokeTest Case Scripts/AItest_Streamlit_Regression_chat"
+2. ./docker-start.sh
+3. Open http://localhost:3005
+4. Generate tests!
+
+
+🛑 QUICK STOP
+══════════════════════════════════════════════════════════════════════
+1. ./docker-stop.sh
+2. Choose option 1 (or 2 for full cleanup)
+
+
+✅ STATUS CHECK
+══════════════════════════════════════════════════════════════════════
+docker compose ps
+curl http://localhost:8005/api/health
+curl http://localhost:3005
+
+
+═══════════════════════════════════════════════════════════════════════
+Need help? Check DOCKER_START_STOP_GUIDE.md for detailed explanations
+═══════════════════════════════════════════════════════════════════════

@@ -1,0 +1,51 @@
+# Test Input Steps: Login_test
+Generated: Mon Jan 19 03:36:07 PM IST 2026
+URL: https://medjourney-dev.nstarxinc.com/signin
+
+## Description
+Login
+
+## Test Steps
+
+### Screenshot 1 - UI Elements
+
+**Step 1:** Enter text in the 'Username' field
+   - Element: Input field
+   - Label/Name: Username
+   - Description: Username input field
+
+**Step 2:** Enter password in the 'Password' field
+   - Element: Input field
+   - Label/Name: Password
+   - Description: Password input field
+
+**Step 3:** Click the 'Button' button
+   - Element: Button
+   - Description: Toggle password visibility button
+
+**Step 4:** Check/Uncheck the 'Remember for 30 days' checkbox
+   - Element: Checkbox
+   - Description: Remember for 30 days checkbox
+
+**Step 5:** Click the 'Forgot password' link
+   - Element: Hyperlink
+   - Description: Forgot password link
+
+**Step 6:** Click the 'Sign in' button
+   - Element: Button
+   - Description: Sign in submit button
+
+
+## Total Steps: 6
+
+## Expected Result
+All steps should execute successfully, and the test should complete without errors.
+
+## Generated With
+- AI-powered screenshot analysis
+- Claude Vision API element detection
+- Self-healing locator strategies
+- Iframe and dynamic element detection
+
+---
+*These steps can be used as input for test case generation or manual testing.*
